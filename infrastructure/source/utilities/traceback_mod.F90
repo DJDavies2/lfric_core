@@ -11,9 +11,9 @@
 !> empty.
 module traceback_mod
 
-#if defined(__INTEL_COMPILER)
-  use :: ifcore, only : tracebackqq
-#endif
+!#if defined(__INTEL_COMPILER)
+!  use, intrinsic :: ifcore, only : tracebackqq
+!#endif
 
 implicit none
 
@@ -30,8 +30,8 @@ contains
 
 #if defined(__GFORTRAN__)
     call backtrace()
-#elif defined(__INTEL_COMPILER)
-    call tracebackqq("Traceback for above", user_exit_code=-1)
+!#elif defined(__INTEL_COMPILER)
+!    call tracebackqq("Traceback for above", user_exit_code=-1)
 #endif
 
   end subroutine traceback
