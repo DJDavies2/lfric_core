@@ -91,7 +91,10 @@ real(real64), private :: var_var1
     character(len=*),         intent(in) :: field_id
     real(dp_xios), optional,  intent(in) :: dat(:,:)
 
+write(0, '(a,i0)') "in xios_send_field 1, size(dat,dim=1) = ", size(dat,dim=1); flush(0)
+write(0, '(a,i0)') "in xios_send_field 1, size(dat,dim=2) = ", size(dat,dim=2); flush(0)
     call mock_xios_data%set_data(dat)
+write(0, '(a)') "in xios_send_field 2"; flush(0)
 
   end subroutine xios_send_field
 

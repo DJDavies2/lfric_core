@@ -42,7 +42,7 @@ FFLAGS_DEBUG              = -g
 FFLAGS_WARNINGS           = -Wall -Werror=conversion -Werror=unused-variable \
                             -Werror=character-truncation -Werror=unused-value \
                             -Werror=tabs
-FFLAGS_UNIT_WARNINGS      = -Wall -Wconversion -Wunused-variable \
+FFLAGS_UNIT_WARNINGS      = -Wall -Wunused-variable \
                             -Wcharacter-truncation -Werror=unused-value \
                             -Werror=tabs
 FFLAGS_INIT               = -finit-integer=31173 -finit-real=snan \

@@ -12,10 +12,12 @@ ifeq '$(MPIC_COMPILER)' 'g++'
   CXX_COMPILER = g++
 else ifeq '$(MPIC_COMPILER)' 'icc'
   CXX_COMPILER = icc
+else ifeq '$(MPIC_COMPILER)' 'Intel(R)'
+  CXX_COMPILER = icpx
 else ifeq '$(MPIC_COMPILER)' 'Cray'
   CXX_COMPILER = craycc
 else
-  $(error Unrecognised mpic++ compiler option: "$MPIC_COMPILER")
+  $(error Unrecognised mpic++ compiler option: "$(MPIC_COMPILER)")
 endif
 
 include $(LFRIC_BUILD)/cxx/$(CXX_COMPILER).mk
